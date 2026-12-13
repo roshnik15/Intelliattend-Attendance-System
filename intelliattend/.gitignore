@@ -7,3 +7,4 @@ venv/
 data/
 *.wav
 faces/
+private_uploads/
