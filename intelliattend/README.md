@@ -60,7 +60,7 @@ Teacher Portal / Student Portal
    ```
    Open http://127.0.0.1:5000 in your browser.
 
-## Demo flow (for your viva)
+## Demo flow
 
 1. Register a teacher and two students.
 2. Teacher: create a course, open its QR.
@@ -90,7 +90,7 @@ Teacher Portal / Student Portal
 - Voice matching alone is spoofable by recordings; face + voice together is stronger. Add liveness
   detection (blink/head-turn challenge) as a future improvement.
 - Browsers only expose the camera and microphone on `localhost` or HTTPS. To test from a phone, serve the app over HTTPS (for example with an ngrok tunnel).
-- Do not upload real biometric data to a public GitHub repo.
+
 
 ## Before launch
 
