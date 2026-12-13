@@ -1,0 +1,73 @@
+{% extends "legal_base.html" %}
+{% block title %}Privacy Policy{% endblock %}
+{% block body %}
+<h1>Privacy Policy</h1>
+<p class="muted">Effective {{ effective_date }}</p>
+
+<p>IntelliAttend records class attendance using face recognition, an optional spoken check-in and QR course enrollment.
+This policy explains what personal data the service handles and why. The service is operated by {{ operator_name }}
+("we", "us"). You can reach us at <a href="mailto:{{ contact_email }}">{{ contact_email }}</a>.</p>
+
+<h2>What we collect</h2>
+<ul>
+  <li><strong>Account details:</strong> your name, email address, role (teacher or student) and, for students, a roll number.
+      Your password is stored only as a salted hash. We cannot read it.</li>
+  <li><strong>Course data:</strong> the courses a teacher creates and the courses a student joins.</li>
+  <li><strong>Attendance records:</strong> for each class session, whether you were marked present or absent, the time it was recorded,
+      how it was recorded (face, face and voice, classroom photo scan, or automatically at the end of a session)
+      and the recognition confidence score.</li>
+  <li><strong>Biometric templates:</strong> a face template (a list of 128 numbers) and, if you record one, a voice template
+      (a list of 256 numbers). These are calculated from the photo and recording you provide during registration.</li>
+</ul>
+
+<h2>What we do not keep</h2>
+<p>Photos, camera frames, QR images and voice recordings are sent from your browser to our server and used only to calculate
+a template or to compare against one. They are not saved. Only the resulting numbers and the attendance record are stored.
+A template is a set of numbers, not an image or a recording, but it is still personal data and we treat it as sensitive.</p>
+
+<h2>Why we use your data</h2>
+<ul>
+  <li>To confirm who you are when attendance is taken and to record it.</li>
+  <li>To show students their own attendance and to show teachers the attendance of the students in their courses.</li>
+  <li>To calculate attendance percentages, trends, risk levels and the number of classes needed to reach the required percentage.
+      These are informational. They do not decide grades or any other outcome by themselves.</li>
+  <li>To keep accounts secure.</li>
+</ul>
+
+<h2>Consent for biometric data</h2>
+<p>We process face and voice templates only with your consent, which you give when you create your account.
+You can withdraw it at any time by emailing us. If you withdraw consent, your templates are deleted and biometric check-in
+stops working for you. Please speak to your teacher or institution about how your attendance will be recorded instead.</p>
+
+<h2>Who can see your data</h2>
+<ul>
+  <li>Students see their own records only.</li>
+  <li>Teachers see the names, roll numbers, attendance records and confidence scores of students enrolled in their own courses.</li>
+  <li>Face and voice templates are never displayed to anyone in the service.</li>
+  <li>Our database and hosting providers store the data on our behalf.</li>
+  <li>We do not sell personal data and we do not use it for advertising.</li>
+</ul>
+
+<h2>Cookies and browser storage</h2>
+<p>When you log in, a login token is kept in your browser's local storage so you stay signed in. It expires after
+{{ token_hours }} hours. The service does not use advertising or analytics cookies or trackers.</p>
+
+<h2>How long we keep it</h2>
+<p>We keep attendance records and account details {{ retention_period }}. Biometric templates are deleted when you
+withdraw consent, when you ask us to delete your account, or when your account is removed.</p>
+
+<h2>Security</h2>
+<p>Passwords are hashed, connections to the service are encrypted with HTTPS, and login tokens expire.
+No online service can promise perfect security. If we learn of a breach affecting your data we will tell you as the law requires.</p>
+
+<h2>Young users</h2>
+<p>If you are under 18, a parent, guardian or your institution may need to give consent on your behalf where the law requires it.</p>
+
+<h2>Your rights</h2>
+<p>You can ask us to show you the data we hold about you, correct it, delete it, or stop using your biometric templates.
+Email <a href="mailto:{{ contact_email }}">{{ contact_email }}</a> and we will respond. Some attendance records may need to be kept
+if your institution is required to keep them. If you are unhappy with our answer you can complain to your local data protection authority.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy we will update the effective date above. If a change affects how we use biometric data we will ask for your consent again.</p>
+{% endblock %}

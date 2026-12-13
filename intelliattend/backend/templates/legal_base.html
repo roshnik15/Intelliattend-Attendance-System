@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% endblock %} | IntelliAttend</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="legal-head">
+    <a href="/"><img class="top-logo" src="/assets/logo-horizontal.png" alt="IntelliAttend"></a>
+    <a href="/">Back to site</a>
+  </div>
+  <main class="legal">
+    <div class="card">
+      {% block body %}{% endblock %}
+    </div>
+  </main>
+  <footer class="site-footer">
+    <a href="/privacy">Privacy Policy</a>
+    <a href="/terms">Terms and Conditions</a>
+  </footer>
+</body>
+</html>

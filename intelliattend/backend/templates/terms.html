@@ -1,0 +1,61 @@
+{% extends "legal_base.html" %}
+{% block title %}Terms and Conditions{% endblock %}
+{% block body %}
+<h1>Terms and Conditions</h1>
+<p class="muted">Effective {{ effective_date }}</p>
+
+<p>These terms govern your use of IntelliAttend, operated by {{ operator_name }} ("we", "us"). By creating an account or using
+the service you agree to them. Please read them together with our <a href="/privacy">Privacy Policy</a>.</p>
+
+<h2>Your account</h2>
+<ul>
+  <li>Give accurate information and keep your password private. One account belongs to one person.</li>
+  <li>You are responsible for what happens under your account.</li>
+  <li>Tell us at <a href="mailto:{{ contact_email }}">{{ contact_email }}</a> if you think someone else has access to it.</li>
+</ul>
+
+<h2>Biometric registration and check-in</h2>
+<ul>
+  <li>Register only your own face and your own voice.</li>
+  <li>Do not mark attendance for another person, and do not try to fool the system with photos, screens, recordings or masks.</li>
+  <li>Check in only while you are present at the class.</li>
+  <li>Attendance marked through misuse may be removed and may be reported to your institution.</li>
+</ul>
+
+<h2>Teachers</h2>
+<ul>
+  <li>Use the service only for courses you are authorised to teach, and only for attendance purposes.</li>
+  <li>Make sure you have the authority of your institution to collect attendance from your students this way.</li>
+  <li>Treat student data as confidential. Do not share it or export it beyond what your role and the law allow.</li>
+  <li>Classroom photos you upload may contain people who are not enrolled. They are used only to find enrolled students and are not saved.</li>
+</ul>
+
+<h2>Accuracy of recognition and reports</h2>
+<p>Face and voice recognition is probabilistic. It can wrongly accept or wrongly reject a person, especially in poor light, with a
+poor microphone or after a change in appearance. Teachers can review records and confidence scores and are responsible for correcting
+mistakes. Risk levels and attendance recommendations are informational and are not decisions about any student.</p>
+
+<h2>Acceptable use</h2>
+<ul>
+  <li>Do not attempt to access other people's data, test the service's security without permission, or interfere with its operation.</li>
+  <li>Do not use the service for anything unlawful.</li>
+</ul>
+
+<h2>Availability</h2>
+<p>We aim to keep the service running but cannot promise it will always be available or error free. Do not rely on it as the only
+record of attendance where a missed record would cause serious harm.</p>
+
+<h2>Suspension and ending your account</h2>
+<p>We may suspend or close an account that breaks these terms. You can stop using the service at any time and can ask us to delete your account
+and data as described in the Privacy Policy.</p>
+
+<h2>Liability</h2>
+<p>The service is provided as it is. To the extent the law allows, we are not liable for indirect or consequential loss arising from its use,
+including loss caused by an incorrect or missing attendance record. Nothing in these terms limits liability that cannot be limited by law.</p>
+
+<h2>Changes to these terms</h2>
+<p>We may update these terms. We will change the effective date above, and continuing to use the service after a change means you accept it.</p>
+
+<h2>Governing law and contact</h2>
+<p>These terms are governed by {{ governing_law }}. Questions can be sent to <a href="mailto:{{ contact_email }}">{{ contact_email }}</a>.</p>
+{% endblock %}

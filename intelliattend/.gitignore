@@ -1,0 +1,10 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Never commit real biometric data
+data/
+*.wav
+faces/
